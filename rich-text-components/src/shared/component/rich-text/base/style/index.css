@@ -1,0 +1,32 @@
+.richtext {
+    @apply h-6 w-full resize-none outline-none;
+}
+
+.richtext__wrapper {
+    @apply border-border-input-primary text-text-primary min-h-12 cursor-pointer overflow-hidden rounded-2xl border !bg-white px-3.5 pt-3;
+}
+
+.richtext__wrapper:focus-within {
+    @apply border-border-blue;
+}
+
+.richtext__wrapper.disabled {
+    @apply bg-bg-disabled-light border-none;
+}
+
+.richtext__placeholder {
+    @apply text-text-secondary text-[12px];
+}
+
+.richtext__placeholder.disabled {
+    @apply text-text-disabled;
+}
+
+.richtext__collapse-content {
+    overflow-wrap: break-word;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+
+    @apply leading-5;
+}

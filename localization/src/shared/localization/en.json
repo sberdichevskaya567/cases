@@ -1,0 +1,17 @@
+{
+  "subscription": {
+    "currency_euro": "Euro",
+    "currency_rub_short": "RUB",
+    "currency_rub_full": "Rubles",
+    "currency": "Subscription currency",
+    "benefit": "Benefit",
+    "autopay": "Auto-payment",
+    "price": "Price",
+    "promo_code": "Promo code",
+    "points": "Points",
+    "terms_agreement": "I accept the privacy policy, public offer, and subscription agreement",
+    "points_unavailable": "You have no points available to use",
+    "points_use": "Use points",
+    "promo_code_use": "Use promo code"
+  }
+}

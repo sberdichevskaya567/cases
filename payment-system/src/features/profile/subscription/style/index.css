@@ -1,0 +1,5 @@
+.subscription-content-block {
+    @apply max-w-full;
+
+    @apply min-laptop:max-w-laptop;
+}
